@@ -18,3 +18,18 @@ module unload python
 hash -r
 conda activate /usr/workspace/yusuf1/env_name
 ```
+
+
+try this:
+```
+flux alloc -N 1 -q pdebug -t 1h
+conda deactivate
+module load python/3.12
+module load rocm/7.1.1
+conda activate /usr/workspace/yusuf1/env_name
+export PATH="/usr/workspace/yusuf1/env_name/bin:$PATH"
+hash -r
+which python
+python -c "import sys; print(sys.executable); print(sys.prefix)"
+python -c "import torch; print(torch.__version__); print(torch.version.hip)"
+```
