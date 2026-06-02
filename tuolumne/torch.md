@@ -23,6 +23,7 @@ conda activate /usr/workspace/yusuf1/env_name
 try this:
 ```
 cd /usr/workspace/yusuf1/
+source ~/.bashrc
 flux alloc -N 1 -q pdebug -t 1h
 conda deactivate
 module load python/3.12
