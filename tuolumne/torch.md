@@ -33,6 +33,8 @@ hash -r
 which python
 python -c "import sys; print(sys.executable); print(sys.prefix)"
 python -c "import torch; print(torch.__version__); print(torch.version.hip)"
+export HIP_VISIBLE_DEVICES="$ROCR_VISIBLE_DEVICES"
+unset ROCR_VISIBLE_DEVICES
 ```
 
 tuolumne workspace paths:
