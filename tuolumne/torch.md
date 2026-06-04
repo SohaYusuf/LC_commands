@@ -19,7 +19,6 @@ hash -r
 conda activate /usr/workspace/yusuf1/env_name
 ```
 
-
 try this:
 ```
 cd /usr/workspace/yusuf1/
@@ -34,4 +33,24 @@ hash -r
 which python
 python -c "import sys; print(sys.executable); print(sys.prefix)"
 python -c "import torch; print(torch.__version__); print(torch.version.hip)"
+```
+
+tuolumne workspace paths:
+```
+/g/g90/yusuf1
+    dotfiles, shell startup files, tiny helper scripts only
+
+/usr/workspace/yusuf1
+    active code repositories
+    conda/env directories
+    small notebooks/scripts
+
+/p/lustre5/yusuf1
+    datasets
+    checkpoints
+    Ray outputs/temp
+    model outputs
+    large logs
+    archived inactive projects
+    VS Code server
 ```
