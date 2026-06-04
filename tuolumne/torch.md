@@ -37,7 +37,14 @@ export HIP_VISIBLE_DEVICES="$ROCR_VISIBLE_DEVICES"
 unset ROCR_VISIBLE_DEVICES
 chmod +x run_grl_amg.flux
 ```
-
+Run the script on tuolumne:
+```
+flux queue list
+flux resource list
+flux jobs -A
+flux batch -N 1 -n 1 -g 1 -t 30m ./run_grl_amg.flux
+flux jobs -A
+```
 tuolumne workspace paths:
 ```
 /g/g90/yusuf1
